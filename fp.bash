@@ -4,7 +4,8 @@
 #   source ~/.bashrc
 #
 # If fzf is installed, fp uses it as a fuzzy picker when a lookup is
-# ambiguous, has no direct match, or no name is given.
+# ambiguous, has no direct match, or no name is given. Unique fuzzy
+# results auto-launch via fzf's --select-1.
 
 _fp_list_apps() {
   flatpak list --app --columns=name,application |
