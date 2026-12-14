@@ -4,6 +4,8 @@
 
 The files in this repo are **placeholders**, not runnable scripts. Do not execute `fp.bash` or `fp.fish` directly. Copy the function from the matching file into your shell's config file.
 
+If `fzf` is installed, `fp` also works as a fuzzy picker when a lookup is ambiguous, has no direct match, or when you give it no name at all.
+
 ## Bash
 
 1. Copy the entire contents of `fp.bash` into `~/.bashrc`.
@@ -53,10 +55,21 @@ The files in this repo are **placeholders**, not runnable scripts. Do not execut
 - The full Flatpak ID can also be used.
 - Duplicate rows for the same ID, such as user and system installs, are ignored.
 - If several different apps match, `fp` prints the candidates instead of guessing.
-- Extra words are passed to the app when the full phrase is not a match, so `fp gimp ~/pic.png` works.
+- The first argument is the name or ID; everything after it is passed to the app, so `fp gimp ~/pic.png` works.
 - Quote multi-word app names: `fp "visual studio code"`.
 
 Note: deduplication is by app ID only. If you intentionally have multiple branches of the same app installed, launching by ID alone may require `flatpak run --branch=...`.
+
+## Optional fzf integration
+
+If `fzf` is installed, `fp` uses it only when it needs help:
+
+- An exact or unique name/ID still launches directly, with no picker.
+- An ambiguous or no-direct-match lookup opens `fzf`, pre-filled with what you typed.
+- Running `fp` with no arguments opens the full picker.
+- Enter launches the selected app; Esc or Ctrl-C cancels.
+
+If `fzf` is not installed, behavior is unchanged.
 
 ## License
 
