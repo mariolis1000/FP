@@ -1,5 +1,7 @@
-# Bash version. Source this from ~/.bashrc:
-#   source ~/Proj/FP/fp.bash
+# Bash placeholder for the `fp` function.
+# Do NOT run this file directly: it is not a standalone script.
+# Copy the function below into your ~/.bashrc, then reload with:
+#   source ~/.bashrc
 
 fp() {
   local q="${1-}" id

@@ -1,5 +1,7 @@
-# Fish version. Source this from ~/.config/fish/config.fish:
-#   source ~/Proj/FP/fp.fish
+# Fish placeholder for the `fp` function.
+# Do NOT run this file directly: it is not a standalone script.
+# Copy the function below into ~/.config/fish/config.fish, then reload with:
+#   source ~/.config/fish/config.fish
 
 function fp --description 'Run a Flatpak app by name or ID'
     if not set -q argv[1]; or test -z "$argv[1]"
