@@ -57,3 +57,7 @@ The files in this repo are **placeholders**, not runnable scripts. Do not execut
 - Quote multi-word app names: `fp "visual studio code"`.
 
 Note: deduplication is by app ID only. If you intentionally have multiple branches of the same app installed, launching by ID alone may require `flatpak run --branch=...`.
+
+## License
+
+BSD 3-Clause. See [LICENSE](LICENSE).
