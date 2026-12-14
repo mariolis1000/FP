@@ -1,6 +1,6 @@
 # FP
 
-`fp` launches an installed Flatpak app by its human-readable name — or by its ID — so you do not have to remember `org.something.App`.
+`fp` is a Bash and Fish helper that launches an installed Flatpak app by its human-readable name — or by its ID — so you do not have to remember `org.something.App`.
 
 If `fzf` is installed, `fp` also works as a fuzzy picker when a lookup is ambiguous, has no direct match, or when you give it no name at all.
 
