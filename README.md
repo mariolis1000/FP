@@ -2,6 +2,8 @@
 
 `fp` launches an installed Flatpak app by its human-readable name — or by its ID — so you do not have to remember `org.something.App`.
 
+If `fzf` is installed, `fp` also works as a fuzzy picker when a lookup is ambiguous, has no direct match, or when you give it no name at all.
+
 > **Interactive picker (requires `fzf`):** run `fp` with no arguments. If you want fuzzy queries to always ask for confirmation, remove `--select-1` from `_fp_pick_app`.
 
 The files in this repo are **placeholders**, not runnable scripts. Do not execute `fp.bash` or `fp.fish` directly. Copy the function from the matching file into your shell's config file.
