@@ -68,6 +68,12 @@ Note: deduplication is by app ID only. If you intentionally have multiple branch
 
 If `fzf` is installed, `fp` uses it only when an exact or unique substring match has not already settled on one app.
 
+- An exact or unique name/ID still launches directly, with no picker.
+- An ambiguous or no-direct-match lookup opens `fzf`, pre-filled with what you typed.
+- Running `fp` with no arguments opens the full picker.
+
+Details:
+
 - `fp gimp` is exact, so it launches immediately without invoking `fzf`.
 - `fp gmip` has no exact/substring match, so `fzf` fuzzy-filters the deduplicated `Name<TAB>ID` list using `gmip` as the initial query and finds GIMP.
 - `fzf` searches the whole line, including the ID, so a short query can also match ID text.
