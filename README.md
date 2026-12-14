@@ -6,9 +6,21 @@ If `fzf` is installed, `fp` also works as a fuzzy picker when a lookup is ambigu
 
 > **Interactive picker (requires `fzf`):** run `fp` with no arguments. If you want fuzzy queries to always ask for confirmation, remove `--select-1` from `_fp_pick_app`.
 
+## Install
+
+From a clone of this repo:
+
+```sh
+./install.sh bash   # or: fish / both / auto
+```
+
+The script appends a guarded `source ...` line to the matching config file, so running it twice will not duplicate the entry. Reload with `source ~/.bashrc` or `source ~/.config/fish/config.fish`.
+
+## Manual install
+
 The files in this repo are **placeholders**, not runnable scripts. Do not execute `fp.bash` or `fp.fish` directly. Copy the function from the matching file into your shell's config file.
 
-## Bash
+### Bash
 
 1. Copy the entire contents of `fp.bash` into `~/.bashrc`.
 2. Reload Bash:
@@ -27,7 +39,7 @@ The files in this repo are **placeholders**, not runnable scripts. Do not execut
    fp org.gimp.GIMP
    ```
 
-## Fish
+### Fish
 
 1. Copy the entire contents of `fp.fish` into `~/.config/fish/config.fish`.
    Create the directory and file first if they do not exist:
